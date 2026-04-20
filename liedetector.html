@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lie Detector Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Header -->
+  <header>
+    <h1>🕵️ Lie Detector</h1>
+    <p class="subtitle">Behavior Analysis System</p>
+  </header>
+
+  <!-- Main Card -->
+  <div class="card">
+
+    <!-- Question Section -->
+    <section class="question-section">
+      <h2>Question</h2>
+      <p id="question"></p>
+    </section>
+
+    <!-- Input Section -->
+    <section class="input-section">
+      <label for="answer">Your Answer</label>
+      <textarea id="answer" placeholder="Type honestly..."></textarea>
+    </section>
+
+    <!-- Controls -->
+    <section class="controls">
+      <button onclick="analyze()">Start Analysis</button>
+    </section>
+
+    <!-- Loading -->
+    <section id="loading" class="hidden">
+      <p>🔍 Scanning behavior...</p>
+    </section>
+
+    <!-- Result Section -->
+    <section id="resultSection" class="hidden">
+      <h2>Result</h2>
+      <p id="result"></p>
+
+      <div class="stats">
+        <div><strong>Confidence:</strong> <span id="confidence"></span></div>
+        <div><strong>Time:</strong> <span id="time"></span></div>
+        <div><strong>Backspaces:</strong> <span id="backs"></span></div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>⚠️ This is a simulated system for fun</p>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
